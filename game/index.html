@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lumen Labyrinth — five lantern-lit mazes</title>
+    <meta
+      name="description"
+      content="Carry a lantern through five fog-bound labyrinths: gather gems, fetch keys for locked doors, dodge the spikes and reach the glowing exit against the clock."
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #0b0e1a;
+      }
+      #game {
+        display: block;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="game" aria-label="Lumen Labyrinth game canvas"></canvas>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
